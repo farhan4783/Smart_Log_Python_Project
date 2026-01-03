@@ -1,0 +1,7 @@
+2026-01-02 10:12:45 INFO User logged in
+2026-01-02 10:13:01 WARNING Disk usage high
+2026-01-02 10:13:15 ERROR Database connection failed
+2026-01-02 10:14:22 INFO File uploaded
+2026-01-02 10:15:10 ERROR Timeout while connecting to service
+2026-01-02 10:16:05 WARNING Memory usage high
+2026-01-02 10:17:30 INFO User logged out
